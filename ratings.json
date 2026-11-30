@@ -5006,13 +5006,19 @@
     "artworkId": "6a4b44c95c7cd75eb8bfb7dc",
     "author": "karl",
     "category": "new",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       1,
+      0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "linework definition, textures, and brush technique",
@@ -5299,15 +5305,21 @@
     "artworkId": "6a4b452b5c7cd75eb8c1bbd9",
     "author": "karl",
     "category": "new",
-    "elo": 1200,
-    "voteCount": 4,
+    "elo": 1208,
+    "voteCount": 5,
     "recentResults": [
       0,
       1,
       1,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": "The composition creates a sense of depth and perspective, drawing the viewer's eye from the foreground cliff to the distant horizon."
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
