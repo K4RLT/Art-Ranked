@@ -5130,13 +5130,19 @@
     "artworkId": "6a4b44cc5c7cd75eb8bfc3db",
     "author": "karl",
     "category": "new",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": "The strong contrast between the red and white clothing and the white background creates a clear focal point."
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
@@ -5740,13 +5746,19 @@
     "artworkId": "6a4b44db5c7cd75eb8c01d73",
     "author": "karl",
     "category": "new",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "anatomy, proportions, and character silhouette",
