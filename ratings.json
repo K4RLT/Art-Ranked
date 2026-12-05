@@ -5316,13 +5316,19 @@
     "artworkId": "6a4b44ce5c7cd75eb8bfca2d",
     "author": "karl",
     "category": "new",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": "The artwork's playful and energetic style creates a sense of joy and lightheartedness."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
@@ -5614,13 +5620,19 @@
     "artworkId": "6a4b45255c7cd75eb8c1a318",
     "author": "karl",
     "category": "new",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "color theory, palette harmony, and lighting atmosphere",
