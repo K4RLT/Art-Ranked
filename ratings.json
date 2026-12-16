@@ -6251,13 +6251,19 @@
     "artworkId": "6a4b44cb5c7cd75eb8bfc0e2",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1224,
+    "voteCount": 3,
     "recentResults": [
+      1,
       1,
       1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": "The artwork's composition, framing, and focal point clarity are enhanced by the clear, expressive lines and bold colors."
+      },
       {
         "by": "ai",
         "criteria": "linework definition, textures, and brush technique",
@@ -6593,13 +6599,19 @@
     "artworkId": "6a4b44cc5c7cd75eb8bfc3e1",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
