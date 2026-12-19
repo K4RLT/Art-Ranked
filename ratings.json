@@ -6852,13 +6852,19 @@
     "artworkId": "6a4b44d85c7cd75eb8c00982",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1224,
+    "voteCount": 3,
     "recentResults": [
+      1,
       1,
       1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": "The artwork's use of red for the 'X' creates a striking contrast against the black and white palette, enhancing the overall visual impact."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
@@ -7488,13 +7494,19 @@
     "artworkId": "6a4b44ca5c7cd75eb8bfbd41",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "color theory, palette harmony, and lighting atmosphere",
