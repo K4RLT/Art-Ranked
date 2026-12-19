@@ -6821,13 +6821,19 @@
     "artworkId": "6a4b454d5c7cd75eb8c270eb",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "color theory, palette harmony, and lighting atmosphere",
@@ -7170,13 +7176,19 @@
     "artworkId": "6a4b44e75c7cd75eb8c068c0",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": "The artwork's composition, framing, and focal point clarity are enhanced by the clear, distinct outlines and bold color choices."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
