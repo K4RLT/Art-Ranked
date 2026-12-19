@@ -6945,13 +6945,19 @@
     "artworkId": "6a4b45205c7cd75eb8c18ae6",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": "The simplicity and emotional intensity of the character's expression and pose are primary strengths."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
@@ -7213,13 +7219,19 @@
     "artworkId": "6a4b45295c7cd75eb8c1b502",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1176,
+    "voteCount": 3,
     "recentResults": [
+      0,
       0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "linework definition, textures, and brush technique",
