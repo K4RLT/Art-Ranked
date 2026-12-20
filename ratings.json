@@ -6976,13 +6976,19 @@
     "artworkId": "6a4b44d35c7cd75eb8bfe546",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       1,
+      0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
@@ -7331,13 +7337,19 @@
     "artworkId": "6a4b44cd5c7cd75eb8bfc7b1",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": "The artwork's intricate linework and detailed illustrations create a sense of depth and realism, evoking a peaceful and serene atmosphere."
+      },
       {
         "by": "ai",
         "criteria": "linework definition, textures, and brush technique",
