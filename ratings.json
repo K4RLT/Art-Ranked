@@ -7106,13 +7106,19 @@
     "artworkId": "6a4b44e45c7cd75eb8c053fd",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1224,
+    "voteCount": 3,
     "recentResults": [
+      1,
       1,
       1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": "The artwork utilizes a limited color palette and contrasts the cool blue sky with the warm earth, creating a serene and atmospheric effect."
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
@@ -7461,13 +7467,19 @@
     "artworkId": "6a4b454d5c7cd75eb8c27029",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "linework definition, textures, and brush technique",
