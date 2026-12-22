@@ -7199,13 +7199,19 @@
     "artworkId": "6a4b44d85c7cd75eb8c00b4b",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       1,
+      0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "anatomy, proportions, and character silhouette",
@@ -7510,13 +7516,19 @@
     "artworkId": "6a4b44c55c7cd75eb8bfa2ce",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "composition, framing, and focal point clarity",
+        "reason": "The strong contrast between the white background and the black outlines of the star and cat creates a clear focal point."
+      },
       {
         "by": "ai",
         "criteria": "anatomy, proportions, and character silhouette",
