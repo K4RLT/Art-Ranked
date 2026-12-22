@@ -7168,13 +7168,19 @@
     "artworkId": "6a4b44e25c7cd75eb8c04b13",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": "The stark contrast between the white figure and the dark, ominous background creates a powerful and unsettling visual impact."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
@@ -8003,13 +8009,19 @@
     "artworkId": "6a4b44c95c7cd75eb8bfb68d",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1176,
+    "voteCount": 3,
     "recentResults": [
+      0,
       0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
