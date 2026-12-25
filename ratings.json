@@ -7881,13 +7881,19 @@
     "artworkId": "6a4b44e25c7cd75eb8c0476e",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1176,
+    "voteCount": 3,
     "recentResults": [
+      0,
       0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "anatomy, proportions, and character silhouette",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "color theory, palette harmony, and lighting atmosphere",
@@ -8112,13 +8118,19 @@
     "artworkId": "6a4b3e505c7cd75eb8a19f42",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "anatomy, proportions, and character silhouette",
+        "reason": "The artwork's simplicity and focus on form create a striking contrast between anatomy, proportions, and character silhouette."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
